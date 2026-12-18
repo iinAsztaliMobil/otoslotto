@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.GridPane?>
+
+<ScrollPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.MainController"
+            fitToWidth="true">
+    <GridPane fx:id="grid" hgap="15" vgap="10">
+        <padding>
+            <javafx.geometry.Insets top="15" right="15" bottom="15" left="15"/>
+        </padding>
+    </GridPane>
+</ScrollPane>
