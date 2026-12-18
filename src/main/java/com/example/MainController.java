@@ -3,11 +3,14 @@ package com.example;
 import javafx.application.Platform;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
 import javafx.scene.control.Alert;
 import javafx.scene.control.CheckBox;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.GridPane;
 import javafx.stage.FileChooser;
+import javafx.stage.Stage;
 
 import java.io.File;
 import java.io.IOException;
@@ -46,8 +49,12 @@ public class MainController {
     }
 
     @FXML
-    void onClickAboutBtn(ActionEvent event) {
+    void onClickAboutBtn(ActionEvent event) throws IOException{
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("about.fxml"));
+        Parent root = loader.load();
 
+        Stage stage = (Stage) grid.getScene().getWindow();
+        stage.getScene().setRoot(root);
     }
 
     @FXML
