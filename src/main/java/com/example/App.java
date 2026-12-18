@@ -20,7 +20,7 @@ public class App extends Application {
     public void start(Stage stage) throws IOException {
     try {
         Parent root = FXMLLoader.load(getClass().getResource("main.fxml"));
-        stage.setScene(new Scene(root, 900, 400));
+        stage.setScene(new Scene(root, 950, 500));
         stage.show();
     } catch (Exception e) {
         e.printStackTrace();
